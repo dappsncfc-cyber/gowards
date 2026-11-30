@@ -780,26 +780,6 @@
             }
         }
 
-        // Modal Controls for Funeral Plans Pop-up
-        function openPlansModal() {
-            const modal = document.getElementById('plans-modal');
-            if (modal) {
-                resetModalScroll(modal);
-                modal.classList.remove('hidden');
-                modal.classList.add('flex');
-                document.body.style.overflow = 'hidden';
-            }
-        }
-
-        function closePlansModal() {
-            const modal = document.getElementById('plans-modal');
-            if (modal) {
-                modal.classList.add('hidden');
-                modal.classList.remove('flex');
-                document.body.style.overflow = '';
-            }
-        }
-
         // Modal Controls for Funeral Packages Pop-up
         function openPackagesModal() {
             const modal = document.getElementById('packages-modal');
@@ -1040,7 +1020,6 @@
                 closePackagesModal();
                 closeCoffinsModal();
                 closeCasketsModal();
-                closePlansModal();
                 closeNoticesModal();
                 closeHelpModal();
                 closeContactModal();
@@ -1082,7 +1061,6 @@
                             <button type="button" onclick="openPackagesModal()" class="w-full text-left px-4 py-2.5 text-slate-700 hover:bg-purple-100/50 hover:text-purple-800 transition-colors font-medium">Funeral Packages and Costs</button>
                             <button type="button" onclick="openCoffinsModal()" class="w-full text-left px-4 py-2.5 text-slate-700 hover:bg-purple-100/50 hover:text-purple-800 transition-colors font-medium">Coffins</button>
                             <button type="button" onclick="openCasketsModal()" class="w-full text-left px-4 py-2.5 text-slate-700 hover:bg-purple-100/50 hover:text-purple-800 transition-colors font-medium">Caskets and Scatter Tubes</button>
-                            <button type="button" onclick="openPlansModal()" class="w-full text-left px-4 py-2.5 text-slate-700 hover:bg-purple-100/50 hover:text-purple-800 transition-colors font-medium">Funeral Plans</button>
                             <button type="button" onclick="openDownloadsModal()" class="w-full text-left px-4 py-2.5 text-slate-700 hover:bg-purple-100/50 hover:text-purple-800 transition-colors font-medium">Downloads & Forms</button>
                         </div>
                     </div>
@@ -1114,7 +1092,6 @@
                         <button type="button" onclick="openPackagesModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left py-1.5 hover:text-purple-700 font-medium">Funeral Packages and Costs</button>
                         <button type="button" onclick="openCoffinsModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left py-1.5 hover:text-purple-700 font-medium">Coffins</button>
                         <button type="button" onclick="openCasketsModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left py-1.5 hover:text-purple-700 font-medium">Caskets and Scatter Tubes</button>
-                        <button type="button" onclick="openPlansModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left py-1.5 hover:text-purple-700 font-medium">Funeral Plans</button>
                         <button type="button" onclick="openDownloadsModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left py-1.5 hover:text-purple-700 font-medium">Downloads & Forms</button>
                     </div>
                 </div>
@@ -2021,68 +1998,6 @@
 
             <!-- Modal Footer Note -->
             <div class="text-center pt-2 text-slate-500 text-xs font-medium flex-shrink-0">
-                <p>Gowards Independent Funeral Services Ltd &bull; Available 24 hours a day</p>
-            </div>
-
-        </div>
-    </div>
-
-    <!-- Glassmorphic Pop-Up Modal: Funeral Plans -->
-    <div id="plans-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closePlansModal()">
-        <div class="glass-modal relative w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
-
-            <!-- Close Button -->
-            <button type="button" onclick="closePlansModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
-                <i class="fas fa-times text-lg"></i>
-            </button>
-
-            <!-- Header Section -->
-            <div class="max-w-4xl mx-auto text-center pt-2 mb-10">
-                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">Funeral Plans</h1>
-                <div class="w-24 h-1 accent-bg mx-auto mb-6 rounded-full"></div>
-            </div>
-
-            <!-- Content Body -->
-            <div class="mb-10 text-left">
-                <p class="text-base sm:text-lg text-slate-700 leading-relaxed mb-6">
-                    A funeral plan is an easy way to arrange the funeral you want in advance. A plan allows you to specify your wishes and pay for the funeral director’s services included in your plan.
-                </p>
-                <p class="text-base sm:text-lg text-slate-700 leading-relaxed">
-                    A plan from Golden Charter also includes an allowance towards third party costs. These are essential, non-funeral director services such as the cremation or burial fees.
-                </p>
-            </div>
-
-            <div class="mb-12 overflow-hidden rounded-2xl shadow-sm border border-gray-100">
-                <img src="https://images.weserv.nl/?url=static.wixstatic.com/media/37dc30_a12dd6fd24624cf495cee45f5f27be80~mv2.jpg&w=1200&output=webp&q=80"
-                     alt="Planning for the future"
-                     class="w-full h-auto block">
-            </div>
-
-            <div class="bg-slate-50/80 rounded-2xl p-6 sm:p-8 mb-12 border-l-4 border-[#af4acc] text-left">
-                <p class="text-slate-700 leading-relaxed">
-                    At Gowards Independent Funeral Services Ltd, we work in partnership with Golden Charter to provide you with a simple way to plan ahead.
-                </p>
-            </div>
-
-            <!-- Call to Action -->
-            <div class="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-10 mb-12">
-                <p class="text-slate-300 mb-8 max-w-2xl mx-auto">
-                    Would you like to know more information about how a Golden Charter funeral plan could work for you?
-                </p>
-                <button type="button" onclick="closePlansModal(); openContactModal();" class="inline-block accent-bg hover:bg-purple-700 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-lg cursor-pointer">
-                    Speak with our team
-                </button>
-            </div>
-
-            <!-- Legal Disclosures -->
-            <div class="pt-8 border-t border-gray-200/80 text-xs text-slate-500 space-y-3 text-left mb-6">
-                <p class="italic">
-                    Gowards Independent Funeral Services Ltd is an appointed representative of Golden Charter Limited trading as Golden Charter Funeral Plans which is authorised and regulated by the Financial Conduct Authority (FRN:965279).
-                </p>
-            </div>
-
-            <!-- Modal Footer Note -->
-            <div class="text-center pt-4 pb-2 text-slate-500 text-xs font-medium">
                 <p>Gowards Independent Funeral Services Ltd &bull; Available 24 hours a day</p>
             </div>
 
