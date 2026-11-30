@@ -3,7 +3,7 @@ const DEFAULT_CATALOG = [
     "id": "pkg-1",
     "category": "Funeral Packages",
     "title": "Direct Unattended Cremation",
-    "price": "£1,700.00 including disbursements",
+    "price": "£1,900.00 including disbursements",
     "description": "The provision of the Funeral Director’s services and attending to all necessary arrangements for the direct unattended cremation without guests permitted at Mintlyn Crematorium, who would choose the date and time of the direct unattended cremation or burial."
   },
   {
@@ -21,13 +21,6 @@ const DEFAULT_CATALOG = [
     "description": "The provision of the Funeral Director's services and attending to all necessary arrangements for the direct unattended cremation with a private service in our chapel."
   },
   {
-    "id": "pkg-4",
-    "category": "Funeral Packages",
-    "title": "Supreme Cremation",
-    "price": "£3,300.00 inc. disbursements",
-    "description": "The provision of the Funeral Director's services and attending to all necessary arrangements for the funeral service at Cedar Hall, Bluebell Wood including a Civil Celebrant and direct unattended cremation."
-  },
-  {
     "id": "pkg-5",
     "category": "Funeral Packages",
     "title": "Standard Funeral",
@@ -35,25 +28,11 @@ const DEFAULT_CATALOG = [
     "description": ""
   },
   {
-    "id": "pkg-6",
-    "category": "Funeral Packages",
-    "title": "Service of Remembrance for Military Veterans",
-    "price": "From £4,300.00 including disbursements *",
-    "description": "A Remembrance funeral is a fitting way to pay tribute to the brave men and women who have served in the armed forces. Providing a dignified farewell and remembering those who have served and defended their country. Providing an opportunity to honour their service, sacrifices and pay our respects."
-  },
-  {
     "id": "pkg-7",
     "category": "Funeral Packages",
     "title": "Traditional Funeral",
     "price": "* Cremation From £4,500.00 including disbursements",
     "description": ""
-  },
-  {
-    "id": "pkg-8",
-    "category": "Funeral Packages",
-    "title": "Horse Drawn Carriage",
-    "price": "From £5,300.00 inc. disbursements",
-    "description": "Standard Funeral Package including a horse and carriage going via a chosen address."
   },
   {
     "id": "pkg-9",
